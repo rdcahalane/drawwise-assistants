@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "drawwise": {
+      "type": "http",
+      "url": "https://app.drawwise.ai/mcp/public"
+    }
+  }
+}

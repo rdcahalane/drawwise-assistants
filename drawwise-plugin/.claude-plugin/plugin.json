@@ -1,0 +1,11 @@
+{
+  "name": "drawwise",
+  "displayName": "DrawWise",
+  "version": "0.1.0",
+  "description": "DrawWise for hunters and anglers: draw odds and preference points, hunt fit, rut and duck outlooks by ZIP, season peaks, boat ramps and campgrounds, and a free antler score. Answers come from each wildlife agency's own published reports.",
+  "homepage": "https://app.drawwise.ai/",
+  "documentationUrl": "https://app.drawwise.ai/llms.txt",
+  "privacyPolicyUrl": "https://app.drawwise.ai/legal/privacy.html",
+  "termsOfServiceUrl": "https://app.drawwise.ai/legal/terms.html",
+  "keywords": ["hunting", "fishing", "draw odds", "preference points", "rut", "waterfowl", "outdoors"]
+}

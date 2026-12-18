@@ -1,0 +1,11 @@
+{
+  "name": "drawwise",
+  "owner": { "name": "DrawWise" },
+  "plugins": [
+    {
+      "name": "drawwise",
+      "source": "./drawwise-plugin",
+      "description": "Draw odds, hunt fit, rut and duck outlooks, boat ramps and campgrounds from each wildlife agency's own published reports."
+    }
+  ]
+}
